@@ -1,0 +1,28 @@
+# 后端构建上下文排除——避免把巨大的 venv/缓存/产物/前端塞进镜像
+# 注意：prompts/*.md 是流水线运行必需的，绝不能排除，故这里只显式排根级文档
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.npm_cache/
+.pip_cache/
+output/
+output_test/
+output_e2e/
+output_server/
+# 本地端到端实跑产物（calc/weather/web2 等 output_* 目录）——不进后端镜像
+output_*/
+logs/
+website/
+tests/
+.git/
+.gitignore
+.dockerignore
+Dockerfile.backend
+docker-compose.yml
+# 根级文档（prompts/ 下的 .md 不受影响）
+/CLAUDE.md
+/README.md
+# 密钥不烤进镜像，由 compose env_file 注入
+.env
+.env.example

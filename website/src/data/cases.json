@@ -1,0 +1,1503 @@
+{
+  "stats": {
+    "total_cases": 39,
+    "web_cases": 18,
+    "python_cases": 21,
+    "avg_elapsed_sec": 218.0
+  },
+  "cases": [
+    {
+      "user_input": "做一个仓库库存管理系统，支持商品入库出库、库存查询、低库存预警、供应商管理和采购订单",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 368.9,
+      "file_count": 48,
+      "total_tokens": 69323,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 33.9,
+          "total_tokens": 2932
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 119.2,
+          "total_tokens": 8750
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.6,
+          "total_tokens": 7032
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 58.1,
+          "total_tokens": 12132
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 33.9,
+          "total_tokens": 9391
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 111.2,
+          "total_tokens": 29086
+        }
+      ]
+    },
+    {
+      "user_input": "做一个客户关系管理系统（CRM），支持客户信息管理、销售机会跟踪、联系记录、合同管理和销售报表",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 515.8,
+      "file_count": 47,
+      "total_tokens": 84674,
+      "total_calls": 9,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 40.5,
+          "total_tokens": 2966
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 2,
+          "elapsed_sec": 227.5,
+          "total_tokens": 17064
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 11.3,
+          "total_tokens": 7170
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 54.4,
+          "total_tokens": 11737
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 33.8,
+          "total_tokens": 17660
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 3,
+          "elapsed_sec": 141.6,
+          "total_tokens": 28077
+        }
+      ]
+    },
+    {
+      "user_input": "做一个医院预约挂号系统，支持科室管理、医生排班、患者预约、预约查询和取消",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 339.5,
+      "file_count": 42,
+      "total_tokens": 61759,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 29.5,
+          "total_tokens": 2795
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 90.7,
+          "total_tokens": 7314
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 13.3,
+          "total_tokens": 11165
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 56.1,
+          "total_tokens": 10744
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 33.7,
+          "total_tokens": 10385
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 114.6,
+          "total_tokens": 19356
+        }
+      ]
+    },
+    {
+      "user_input": "做一个人力资源管理系统，支持员工档案管理、考勤记录、薪资计算、绩效考核和招聘管理",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 362.3,
+      "file_count": 39,
+      "total_tokens": 60923,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 31.2,
+          "total_tokens": 7948
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 131.4,
+          "total_tokens": 9109
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.6,
+          "total_tokens": 6603
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 58.9,
+          "total_tokens": 12159
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 29.2,
+          "total_tokens": 8406
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 97.8,
+          "total_tokens": 16698
+        }
+      ]
+    },
+    {
+      "user_input": "做一个图书馆管理系统，支持图书录入、借阅管理、归还管理、读者管理和逾期提醒",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 311.4,
+      "file_count": 39,
+      "total_tokens": 49711,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 26.6,
+          "total_tokens": 2708
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 117.9,
+          "total_tokens": 8638
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.0,
+          "total_tokens": 4959
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 41.7,
+          "total_tokens": 8600
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 27.4,
+          "total_tokens": 6937
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 85.2,
+          "total_tokens": 17869
+        }
+      ]
+    },
+    {
+      "user_input": "做一个在线教育平台，支持课程管理、视频上传、学员报名、学习进度跟踪和作业提交",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 369.9,
+      "file_count": 39,
+      "total_tokens": 66191,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 28.3,
+          "total_tokens": 8066
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 2,
+          "elapsed_sec": 168.8,
+          "total_tokens": 14852
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.0,
+          "total_tokens": 5464
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 61.7,
+          "total_tokens": 11380
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 26.6,
+          "total_tokens": 13697
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 68.9,
+          "total_tokens": 12732
+        }
+      ]
+    },
+    {
+      "user_input": "做一个博客平台",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 366.5,
+      "file_count": 37,
+      "total_tokens": 62644,
+      "total_calls": 9,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.3,
+          "total_tokens": 3036
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 50.5,
+          "total_tokens": 4214
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 13.1,
+          "total_tokens": 5165
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 51.5,
+          "total_tokens": 9880
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 2,
+          "elapsed_sec": 46.8,
+          "total_tokens": 13785
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 3,
+          "elapsed_sec": 164.3,
+          "total_tokens": 26564
+        }
+      ]
+    },
+    {
+      "user_input": "做一个电商网站",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 238.4,
+      "file_count": 36,
+      "total_tokens": 47265,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 28.2,
+          "total_tokens": 3204
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 51.0,
+          "total_tokens": 4291
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 13.5,
+          "total_tokens": 5288
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 51.7,
+          "total_tokens": 10021
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 25.5,
+          "total_tokens": 14395
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 70.9,
+          "total_tokens": 10066
+        }
+      ]
+    },
+    {
+      "user_input": "做一个电商商品管理后台，支持商品的增删改查、分类管理、库存管理，需要管理员登录",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 374.2,
+      "file_count": 35,
+      "total_tokens": 54540,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 45.2,
+          "total_tokens": 4155
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 83.8,
+          "total_tokens": 8531
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 12.8,
+          "total_tokens": 5512
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 42.3,
+          "total_tokens": 8545
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 28.1,
+          "total_tokens": 13112
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 91.7,
+          "total_tokens": 14685
+        }
+      ]
+    },
+    {
+      "user_input": "做一个团队任务协作平台，支持项目管理、任务分配、进度跟踪、成员管理和评论功能",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 424.4,
+      "file_count": 33,
+      "total_tokens": 49160,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 32.4,
+          "total_tokens": 4525
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 69.2,
+          "total_tokens": 4911
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 11.3,
+          "total_tokens": 5393
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 64.4,
+          "total_tokens": 11022
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 25.6,
+          "total_tokens": 8130
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 2,
+          "elapsed_sec": 96.4,
+          "total_tokens": 15179
+        }
+      ]
+    },
+    {
+      "user_input": "做一个社区论坛",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 248.0,
+      "file_count": 33,
+      "total_tokens": 42374,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 26.9,
+          "total_tokens": 3979
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 57.5,
+          "total_tokens": 4188
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.9,
+          "total_tokens": 5087
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 61.7,
+          "total_tokens": 10833
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 25.9,
+          "total_tokens": 6101
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 63.2,
+          "total_tokens": 12186
+        }
+      ]
+    },
+    {
+      "user_input": "做一个简单的博客系统",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 340.1,
+      "file_count": 33,
+      "total_tokens": 55184,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 26.8,
+          "total_tokens": 3022
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 32.1,
+          "total_tokens": 4065
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 14.3,
+          "total_tokens": 4819
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 48.9,
+          "total_tokens": 9371
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 24.6,
+          "total_tokens": 6461
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 69.3,
+          "total_tokens": 9764
+        },
+        {
+          "role": "design_enhance",
+          "label": "设计增强",
+          "calls": 1,
+          "elapsed_sec": 90.7,
+          "total_tokens": 17682
+        }
+      ]
+    },
+    {
+      "user_input": "做一个博客系统，支持用户注册登录、文章发布编辑删除、文章列表和详情页",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 202.2,
+      "file_count": 32,
+      "total_tokens": 31577,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 25.2,
+          "total_tokens": 7525
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 64.7,
+          "total_tokens": 3140
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 11.4,
+          "total_tokens": 3174
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 30.4,
+          "total_tokens": 5665
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 27.4,
+          "total_tokens": 5134
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 41.2,
+          "total_tokens": 6939
+        }
+      ]
+    },
+    {
+      "user_input": "做一个社区论坛系统，支持用户注册登录、发帖回帖、点赞收藏、分类浏览和搜索",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 242.9,
+      "file_count": 32,
+      "total_tokens": 53191,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 25.8,
+          "total_tokens": 7600
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 81.5,
+          "total_tokens": 6381
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.2,
+          "total_tokens": 8762
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 47.1,
+          "total_tokens": 8349
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 23.1,
+          "total_tokens": 5702
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 49.8,
+          "total_tokens": 16397
+        }
+      ]
+    },
+    {
+      "user_input": "做一个待办事项应用",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 227.6,
+      "file_count": 31,
+      "total_tokens": 36654,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 28.1,
+          "total_tokens": 3103
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 52.2,
+          "total_tokens": 4289
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 13.1,
+          "total_tokens": 4554
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 40.8,
+          "total_tokens": 8369
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 24.1,
+          "total_tokens": 6278
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 68.9,
+          "total_tokens": 10061
+        }
+      ]
+    },
+    {
+      "user_input": "做一个简单的任务管理应用",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 276.8,
+      "file_count": 30,
+      "total_tokens": 47332,
+      "total_calls": 7,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.1,
+          "total_tokens": 2935
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 22.1,
+          "total_tokens": 3105
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 14.1,
+          "total_tokens": 3705
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 30.1,
+          "total_tokens": 6086
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 24.2,
+          "total_tokens": 5688
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 58.4,
+          "total_tokens": 9100
+        },
+        {
+          "role": "design_enhance",
+          "label": "设计增强",
+          "calls": 1,
+          "elapsed_sec": 82.8,
+          "total_tokens": 16713
+        }
+      ]
+    },
+    {
+      "user_input": "做一个任务管理工具",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 199.7,
+      "file_count": 29,
+      "total_tokens": 33742,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 28.1,
+          "total_tokens": 3027
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 28.0,
+          "total_tokens": 3761
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 10.5,
+          "total_tokens": 3363
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 42.9,
+          "total_tokens": 8151
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 26.2,
+          "total_tokens": 6598
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 62.8,
+          "total_tokens": 8842
+        }
+      ]
+    },
+    {
+      "user_input": "做一个待办事项管理系统，支持创建、完成、删除待办事项",
+      "app_type": "web",
+      "app_framework": "fastapi+sqlite+react+vite+ts",
+      "elapsed_sec": 113.5,
+      "file_count": 26,
+      "total_tokens": 23491,
+      "total_calls": 6,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.3,
+          "total_tokens": 2507
+        },
+        {
+          "role": "system_architect",
+          "label": "系统架构",
+          "calls": 1,
+          "elapsed_sec": 30.0,
+          "total_tokens": 2939
+        },
+        {
+          "role": "uiux_designer",
+          "label": "UI 设计",
+          "calls": 1,
+          "elapsed_sec": 7.4,
+          "total_tokens": 2170
+        },
+        {
+          "role": "backend_developer",
+          "label": "后端开发",
+          "calls": 1,
+          "elapsed_sec": 12.6,
+          "total_tokens": 3411
+        },
+        {
+          "role": "frontend_developer_scaffold",
+          "label": "前端骨架",
+          "calls": 1,
+          "elapsed_sec": 16.7,
+          "total_tokens": 3772
+        },
+        {
+          "role": "frontend_developer_pages",
+          "label": "前端页面",
+          "calls": 1,
+          "elapsed_sec": 20.1,
+          "total_tokens": 8692
+        }
+      ]
+    },
+    {
+      "user_input": "做一个贪吃蛇游戏，支持方向键控制、分数记录、速度递增、暂停继续和最高分保存",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 91.7,
+      "file_count": 10,
+      "total_tokens": 7499,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 26.5,
+          "total_tokens": 2803
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 65.1,
+          "total_tokens": 4696
+        }
+      ]
+    },
+    {
+      "user_input": "开发一个MP3播放软件，支持本地音乐导入、播放列表管理、播放控制与当前播放信息展示",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 220.1,
+      "file_count": 10,
+      "total_tokens": 16099,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 25.8,
+          "total_tokens": 2606
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 194.1,
+          "total_tokens": 13493
+        }
+      ]
+    },
+    {
+      "user_input": "做一个番茄钟计时器，支持25分钟工作+5分钟休息循环、自定义时长、声音提醒和今日完成统计",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 160.9,
+      "file_count": 9,
+      "total_tokens": 12289,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 25.2,
+          "total_tokens": 2702
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 135.6,
+          "total_tokens": 9587
+        }
+      ]
+    },
+    {
+      "user_input": "写一个Markdown转HTML工具，支持标准Markdown语法、代码高亮、自定义CSS主题、批量转换和目录生成",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 190.1,
+      "file_count": 8,
+      "total_tokens": 18350,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 32.1,
+          "total_tokens": 7893
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 157.9,
+          "total_tokens": 10457
+        }
+      ]
+    },
+    {
+      "user_input": "写一个网页爬虫脚本，能爬取指定网站的文章标题和链接，保存到CSV文件",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 53.2,
+      "file_count": 8,
+      "total_tokens": 5426,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 27.6,
+          "total_tokens": 2538
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 25.4,
+          "total_tokens": 2888
+        }
+      ]
+    },
+    {
+      "user_input": "做一个文本编辑器，支持多标签页、语法高亮、查找替换、自动保存和文件树浏览",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 226.2,
+      "file_count": 7,
+      "total_tokens": 14324,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 26.8,
+          "total_tokens": 2789
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 199.3,
+          "total_tokens": 11535
+        }
+      ]
+    },
+    {
+      "user_input": "做一个五子棋游戏，支持人机对战、双人对战、悔棋、计时和棋局保存",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 301.2,
+      "file_count": 5,
+      "total_tokens": 19660,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 31.0,
+          "total_tokens": 3917
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 270.1,
+          "total_tokens": 15743
+        }
+      ]
+    },
+    {
+      "user_input": "做一个图片查看器，支持打开本地图片、缩放旋转、幻灯片播放、图片信息显示和批量浏览",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 71.8,
+      "file_count": 5,
+      "total_tokens": 8390,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 28.9,
+          "total_tokens": 2808
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 42.7,
+          "total_tokens": 5582
+        }
+      ]
+    },
+    {
+      "user_input": "做一个扫雷游戏，支持初级/中级/高级难度、计时、标记地雷、自动展开空白区域",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 171.0,
+      "file_count": 5,
+      "total_tokens": 12951,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 30.2,
+          "total_tokens": 3613
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 140.7,
+          "total_tokens": 9338
+        }
+      ]
+    },
+    {
+      "user_input": "做一个桌面记账本，支持收支记录、分类标签、月度统计图表、数据导出CSV和预算提醒",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 147.0,
+      "file_count": 5,
+      "total_tokens": 16510,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 25.1,
+          "total_tokens": 7519
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 121.8,
+          "total_tokens": 8991
+        }
+      ]
+    },
+    {
+      "user_input": "写一个Excel数据处理脚本，能读取多个Excel文件、合并数据、按条件筛选、统计汇总并输出报告",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 79.9,
+      "file_count": 5,
+      "total_tokens": 8851,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.8,
+          "total_tokens": 4053
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 55.0,
+          "total_tokens": 4798
+        }
+      ]
+    },
+    {
+      "user_input": "写一个文件同步工具，能监控指定目录的文件变化，自动同步到目标目录，支持过滤规则和冲突处理",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 243.7,
+      "file_count": 5,
+      "total_tokens": 15609,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 30.5,
+          "total_tokens": 2906
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 213.0,
+          "total_tokens": 12703
+        }
+      ]
+    },
+    {
+      "user_input": "写一个系统监控脚本，能实时监控CPU、内存、磁盘使用率，超过阈值时发送告警邮件",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 84.5,
+      "file_count": 5,
+      "total_tokens": 8402,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 27.6,
+          "total_tokens": 3090
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 56.7,
+          "total_tokens": 5312
+        }
+      ]
+    },
+    {
+      "user_input": "帮我写一个Python脚本，批量下载指定URL列表里的图片，支持并发下载和断点续传",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 64.1,
+      "file_count": 5,
+      "total_tokens": 7682,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 31.5,
+          "total_tokens": 2827
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 32.4,
+          "total_tokens": 4855
+        }
+      ]
+    },
+    {
+      "user_input": "做一个俄罗斯方块游戏，支持方块旋转、消行得分、速度递增、暂停和最高分记录",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 148.8,
+      "file_count": 4,
+      "total_tokens": 11896,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 31.8,
+          "total_tokens": 2815
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 116.9,
+          "total_tokens": 9081
+        }
+      ]
+    },
+    {
+      "user_input": "做一个推箱子游戏，支持多关卡、撤销步骤、关卡编辑器和通关记录",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 182.5,
+      "file_count": 4,
+      "total_tokens": 12760,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 32.4,
+          "total_tokens": 3274
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 149.9,
+          "total_tokens": 9486
+        }
+      ]
+    },
+    {
+      "user_input": "做一个文件批量重命名工具，支持按规则批量重命名、预览效果、撤销操作",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 106.5,
+      "file_count": 4,
+      "total_tokens": 10981,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 32.8,
+          "total_tokens": 2930
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 73.3,
+          "total_tokens": 8051
+        }
+      ]
+    },
+    {
+      "user_input": "做一个番茄钟应用",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 197.8,
+      "file_count": 4,
+      "total_tokens": 14691,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.2,
+          "total_tokens": 2862
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 173.4,
+          "total_tokens": 11829
+        }
+      ]
+    },
+    {
+      "user_input": "做一个简单的计算器程序，支持基本四则运算、历史记录和科学计算功能",
+      "app_type": "python_gui",
+      "app_framework": "",
+      "elapsed_sec": 68.2,
+      "file_count": 4,
+      "total_tokens": 7338,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 24.8,
+          "total_tokens": 2571
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 43.2,
+          "total_tokens": 4767
+        }
+      ]
+    },
+    {
+      "user_input": "写一个数据库备份脚本，支持MySQL/SQLite备份、压缩存储、定时备份、保留策略和备份验证",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 118.2,
+      "file_count": 4,
+      "total_tokens": 10785,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 29.0,
+          "total_tokens": 4148
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 89.1,
+          "total_tokens": 6637
+        }
+      ]
+    },
+    {
+      "user_input": "写一个日志分析脚本，能解析Nginx访问日志，统计IP访问频率、请求路径分布、状态码分布，输出报告",
+      "app_type": "python_cli",
+      "app_framework": "",
+      "elapsed_sec": 52.9,
+      "file_count": 4,
+      "total_tokens": 6359,
+      "total_calls": 2,
+      "roles": [
+        {
+          "role": "requirements_analyst",
+          "label": "需求分析",
+          "calls": 1,
+          "elapsed_sec": 32.1,
+          "total_tokens": 2682
+        },
+        {
+          "role": "python_developer",
+          "label": "Python 开发",
+          "calls": 1,
+          "elapsed_sec": 20.6,
+          "total_tokens": 3677
+        }
+      ]
+    }
+  ]
+}

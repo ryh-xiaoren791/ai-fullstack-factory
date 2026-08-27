@@ -1,0 +1,31 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.benchmarks/
+
+# ── 虚拟环境 ──
+.venv*/
+venv/
+
+# ── 缓存目录 ──
+.npm_cache/
+.pip_cache/
+
+# ── 密钥 ──
+.env
+
+# ── 运行产物 / 日志 ──
+logs/
+output/
+output_*/
+
+# ── 前端构建产物 ──
+website/node_modules/
+website/dist/
+
+# ── IDE / 系统 ──
+.DS_Store
+.idea/
+.vscode/

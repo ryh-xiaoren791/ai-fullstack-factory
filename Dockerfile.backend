@@ -1,0 +1,42 @@
+# 后端镜像：Python 流水线 + Node（build_verification 会调 npm/npx/node 验证生成的前端）
+# 用多阶段从官方 node 镜像拷 node 进 python 镜像，两者同为 bookworm，glibc 兼容。
+# 用完整版 python:3.12（非 slim）：完整版自带 _tkinter，配合下面的 tk/xvfb 让流水线能对
+# 生成的 GUI 产物做无头构造冒烟 + 回调冒烟（slim 无 _tkinter → 容器内 GUI 冒烟一律跳过）。
+FROM node:20-bookworm-slim AS node
+FROM python:3.12
+
+# 从 node 阶段拷贝 node + npm/npx
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+RUN ln -sf /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
+ && ln -sf /usr/local/lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx \
+ && node --version && npm --version
+
+# 虚拟显示 + tk 运行时库，供 GUI 冒烟无头跑（xvfb 提供 DISPLAY，tk 提供 libtk/libtcl）。
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends xvfb tk \
+ && rm -rf /var/lib/apt/lists/*
+
+# 构建期断言：完整镜像须能 import tkinter，否则 GUI 冒烟在线上仍会全部跳过——早失败早暴露。
+RUN python -c "import tkinter; print('tk ok')"
+
+WORKDIR /app
+
+COPY requirements.txt .
+# 用清华 pip 镜像源装依赖，避免直连官方源 files.pythonhosted.org 超时
+RUN pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple \
+    --trusted-host pypi.tuna.tsinghua.edu.cn -r requirements.txt
+
+# 不缓冲 Python stdout/stderr，docker compose logs backend 才能看到实时流水线进度
+# （放在 pip install 之后，避免使该层缓存失效触发整套依赖重装）
+ENV PYTHONUNBUFFERED=1
+
+# 仅拷贝后端运行所需源码（website/output 等由 .dockerignore 排除）
+COPY . .
+
+# 入口脚本先拉起 Xvfb 设好 DISPLAY，再 exec uvicorn；Xvfb 失败时优雅降级（GUI 冒烟退回 skipped）。
+RUN chmod +x /app/docker-entrypoint.sh
+
+EXPOSE 8000
+ENTRYPOINT ["/app/docker-entrypoint.sh"]
+CMD ["uvicorn", "app_server:app", "--host", "0.0.0.0", "--port", "8000"]

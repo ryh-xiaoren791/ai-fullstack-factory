@@ -1,0 +1,10 @@
+langgraph>=0.4.8
+openai>=1.82.0
+requests>=2.32.3
+python-dotenv>=1.0.1
+fastapi>=0.115.0
+uvicorn>=0.30.6
+# GUI 冒烟/回调冒烟用：harness 在「本解释器」里 import 并构造生成的 GUI 产物，
+# 故运行流水线的环境（含后端 Docker 镜像）需备齐常见第三方 GUI 库，否则产物 import 即失败 → 冒烟被跳过。
+ttkbootstrap>=1.10.1
+customtkinter>=5.2.0

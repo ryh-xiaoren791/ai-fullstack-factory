@@ -1,0 +1,6 @@
+# 前端构建上下文排除——node_modules/dist 在镜像内重新生成
+node_modules
+dist
+.gitignore
+Dockerfile
+.dockerignore
