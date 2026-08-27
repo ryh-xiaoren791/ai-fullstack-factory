@@ -63,18 +63,32 @@ _FALLBACK_UI_SPEC = """# Python UI 设计规范
 理由：基于 tkinter 的现代扁平主题，配色统一，落地稳定。
 主题：flatly
 
-## 2. 色彩系统
+## 2. 窗口
+- 标题：应用主窗口
+- 初始尺寸：900x650
+- 大小可变：是
+
+## 3. 色彩系统
 - 主色：`#2563EB`（hover 加深：`#1D4ED8`）
 - 成功色：`#16A34A` / 警告色：`#D97706` / 错误色：`#DC2626`
 - 背景色：`#F8FAFC` / 前景文字色：`#0F172A` / 次要文字色：`#64748B`
 
-## 3. 字体与排版
+## 4. 字体与排版
 - 字体族：`Microsoft YaHei UI`
 - 字号：标题 16pt / 正文 11pt / 辅助 9pt
-- 控件圆角与内边距：按钮/输入框 padx=12, pady=6
+- 控件内边距：padx=12, pady=6
+- 控件外边距：pady=8
 
-## 4. 布局方向
-顶部工具栏 + 主内容区单栏，控件间距统一，窗口居中并设最小尺寸。"""
+## 5. 逐区域布局方案
+- 顶部工具栏：功能按钮区，Button 水平排布，pack(side="left", padx=4)
+- 主内容区：数据展示/编辑区，Treeview 或 Entry+Button，grid(sticky="nsew")
+- 底部状态栏：状态信息展示，Label，pack(side="bottom", fill="x")
+
+## 6. 控件样式要点
+- 主按钮用 bootstyle="success"
+- 列表行高 28px
+- 输入框宽度统一 280px
+- 弹窗使用模态 Messagebox"""
 
 
 def _validate_ui_spec(ui_spec: str) -> list[str]:

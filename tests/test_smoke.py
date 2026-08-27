@@ -50,14 +50,22 @@ def test_every_agent_model_has_provider():
 
 
 def test_model_remap_targets_consistent():
-    """带 model_remap 的 provider：其 models 集合应与 remap 的键一致，避免漏配。"""
+    """带 model_remap 的 provider：每个带前缀的模型别名都要配 remap，且 remap 键必须真实存在。
+
+    别名（含 "/" 的 provider 前缀形式）需要在请求时映射回真名，故必须配 remap；
+    纯真名（如 gpt-5.5）直接透传，无需（也不应）出现在 remap 里。
+    """
     import config
     for name, prov in config.PROVIDERS.items():
         remap = prov.get("model_remap")
         if not remap:
             continue
-        assert set(remap.keys()) == set(prov.get("models", set())), \
-            f"provider {name} 的 model_remap 键与 models 不一致"
+        models = set(prov.get("models", set()))
+        aliased = {m for m in models if "/" in m}
+        missing = aliased - set(remap.keys())
+        assert not missing, f"provider {name} 的模型别名未配 remap: {sorted(missing)}"
+        extra = set(remap.keys()) - models
+        assert not extra, f"provider {name} 的 remap 指向不存在的模型: {sorted(extra)}"
 
 
 def test_pipeline_compiles():

@@ -59,8 +59,9 @@ _SAFE_FONT_RE = re.compile(r'^f?["\'][\w]+["\']$')
 
 # ttk 输入类控件不支持 padding 构造参数，运行时抛 TclError(unknown option "-padding")。
 # 这是高频崩溃；在无显示容器里冒烟运行会被跳过，所以这里做静态正则兜底（跨行匹配构造调用）。
+# 注意：ttk.Frame / ttk.LabelFrame 是容器，支持 padding，不在拦截之列。
 _TTK_PADDING_RE = re.compile(
-    r'ttk\.(Entry|Combobox|Spinbox|Scale|Progressbar|Scrollbar|LabelFrame)\s*\([^)]*\bpadding\s*=',
+    r'ttk\.(Entry|Combobox|Spinbox|Scale|Progressbar|Scrollbar)\s*\([^)]*\bpadding\s*=',
     re.DOTALL,
 )
 

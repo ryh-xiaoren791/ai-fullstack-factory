@@ -1,5 +1,5 @@
 import os
-import random
+import secrets
 import threading
 import time
 from contextvars import ContextVar
@@ -11,23 +11,15 @@ from openai import OpenAI
 
 from config import AGENT_MODEL_FALLBACKS, PROVIDERS
 
-# 本模块所有出站请求允许访问的端点全集：全部来自 config.PROVIDERS 的固定常量。
-_PROVIDER_URLS = frozenset(
-    url
-    for provider in PROVIDERS.values()
-    for key in ("chat_url", "msg_url", "responses_url")
-    if (url := provider.get(key))
-)
-
-
-def _assert_provider_url(url: str) -> None:
-    """只允许请求 config.PROVIDERS 里配置的固定端点（SSRF 纵深防御）。
-
-    当前调用方传入的 URL 均来自 config 常量而非用户输入；这里显式把关，
-    防止未来把用户可控值传进请求函数时静默变成 SSRF 入口。
-    """
-    if url not in _PROVIDER_URLS:
-        raise RuntimeError(f"拒绝请求未在 config.PROVIDERS 中配置的 URL: {url}")
+# 出站端点全集：`{provider}.{chat|msg|responses}` → 完整 URL（模块常量，全部来自 config.PROVIDERS）。
+# requests 调用点一律经该常量表解析 URL——参数只决定选哪个端点，URL 值本身来自常量，
+# 杜绝把任意 URL 传进请求函数（SSRF 防护，数据流上无 参数→sink 路径）。
+_PROVIDER_ENDPOINTS: dict[str, str] = {
+    f"{pname}.{pkey}": pval
+    for pname, prov in PROVIDERS.items()
+    for pkey, pval in prov.items()
+    if pkey in ("chat_url", "msg_url", "responses_url") and isinstance(pval, str)
+}
 
 
 class _DeterministicError(RuntimeError):
@@ -217,8 +209,10 @@ def clear_run_metrics(run_id: str) -> None:
         _metrics_by_run.pop(run_id, None)
 
 
-def _post_json(url: str, headers: dict[str, str], payload: dict[str, Any], timeout: int) -> dict[str, Any]:
-    _assert_provider_url(url)
+def _post_json(endpoint: str, headers: dict[str, str], payload: dict[str, Any], timeout: int) -> dict[str, Any]:
+    if endpoint not in _PROVIDER_ENDPOINTS:
+        raise RuntimeError(f"拒绝请求未配置的端点: {endpoint}")
+    url = _PROVIDER_ENDPOINTS[endpoint]
     response = requests.post(url, headers=headers, json=payload, timeout=timeout)
     try:
         response.raise_for_status()
@@ -275,7 +269,7 @@ def _call_responses_api(
     temperature: float,
     max_tokens: int,
     api_key: str,
-    url: str,
+    endpoint: str,
     extra_body: dict[str, Any] | None = None,
     timeout: int = 300,
 ) -> dict[str, Any]:
@@ -290,7 +284,9 @@ def _call_responses_api(
     # reasoning effort 从 extra_body 里提取
     if extra_body and extra_body.get("reasoning_effort"):
         payload["reasoning"] = {"effort": extra_body["reasoning_effort"]}
-    _assert_provider_url(url)
+    if endpoint not in _PROVIDER_ENDPOINTS:
+        raise RuntimeError(f"拒绝请求未配置的端点: {endpoint}")
+    url = _PROVIDER_ENDPOINTS[endpoint]
     response = requests.post(
         url,
         headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
@@ -373,7 +369,7 @@ def _call_chat_with_requests_payload(
     temperature: float,
     max_tokens: int,
     api_key: str,
-    url: str,
+    endpoint: str,
     extra_body: dict[str, Any] | None = None,
     timeout: int = 120,
 ) -> dict[str, Any]:
@@ -390,7 +386,7 @@ def _call_chat_with_requests_payload(
     if extra_body:
         payload.update(extra_body)
     return _post_json(
-        url,
+        endpoint,
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
@@ -407,7 +403,7 @@ def _call_messages_with_requests_payload(
     temperature: float,
     max_tokens: int,
     api_key: str,
-    url: str,
+    endpoint: str,
     headers_template: dict[str, str] | None = None,
     api_key_header: str = "x-api-key",
     extra_body: dict[str, Any] | None = None,
@@ -435,7 +431,7 @@ def _call_messages_with_requests_payload(
     }
     if extra_body:
         payload.update(extra_body)
-    return _post_json(url, headers=resolved_headers, payload=payload, timeout=timeout)
+    return _post_json(endpoint, headers=resolved_headers, payload=payload, timeout=timeout)
 
 
 def call_llm(
@@ -492,7 +488,7 @@ def _call_one_model(
                     temperature=temperature,
                     max_tokens=max_tokens,
                     api_key=provider["api_key"],
-                    url=str(provider["responses_url"]),
+                    endpoint=f"{provider['name']}.responses_url",
                     extra_body=provider.get("extra_body"),
                     timeout=timeout,
                 )
@@ -510,7 +506,7 @@ def _call_one_model(
                     temperature=temperature,
                     max_tokens=max_tokens,
                     api_key=provider["api_key"],
-                    url=str(provider["msg_url"]),
+                    endpoint=f"{provider['name']}.msg_url",
                     headers_template=provider.get("message_headers"),
                     api_key_header=str(provider.get("api_key_header", "x-api-key")),
                     extra_body=provider.get("extra_body"),
@@ -530,7 +526,7 @@ def _call_one_model(
                 temperature=temperature,
                 max_tokens=max_tokens,
                 api_key=provider["api_key"],
-                url=str(provider["chat_url"]),
+                endpoint=f"{provider['name']}.chat_url",
                 extra_body=provider.get("extra_body"),
                 timeout=timeout,
             )
@@ -574,6 +570,6 @@ def _call_one_model(
             if attempt < max_retries:
                 # 指数退避 + jitter（×0.5~1.5）：避免多个并发 run 同时撞同一中转抖动时同步重试（thundering herd）。
                 base = min(5 * (2 ** attempt), 30)
-                time.sleep(base * (0.5 + random.random()))
+                time.sleep(base * (0.5 + secrets.SystemRandom().random()))
 
     raise RuntimeError(f"LLM 调用失败（已重试 {max_retries} 次）: {last_error}")

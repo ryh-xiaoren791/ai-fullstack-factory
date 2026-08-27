@@ -150,14 +150,21 @@ def test_generate_app_type_optional(client):
 
 
 def test_forced_app_type_threads_into_initial_state():
-    """create_initial_state 透传 forced_app_type，且 graph 路由据此分流。"""
+    """create_initial_state 透传 forced_app_type，且 graph 路由据此分流。
+
+    强制路线在 route_after_sa 处生效（RA 之后统一先经 SA，RA 不再直接分流）。
+    """
     from state import create_initial_state
-    from graph import route_after_ra
+    from graph import route_after_ra, route_after_sa
     st = create_initial_state("x", forced_app_type="python_gui")
     assert st["forced_app_type"] == "python_gui"
-    # forced 优先于 brief 的相反推断
+    # 所有路线统一先经 SA
+    assert route_after_ra(st) == "system_architect"
+    # forced 优先于 brief 的相反推断，在 SA 之后的路由处分流到 Python 路线
     st["architecture_brief"] = "应用类型：web"
-    assert route_after_ra(st) == "python_ui_designer"
+    st["blueprint"] = {"tech_stack": {"app_type": "web", "backend": "fastapi+sqlite",
+                                      "frontend": "react"}}
+    assert route_after_sa(st) == "python_ui_designer"
 
 
 # ───────────── debug 模式：运行中/已完成两段事件（问题1） ─────────────

@@ -16,8 +16,9 @@ def test_plain_framework_forced_to_gui(monkeypatch):
     spec = (
         "# Python UI 设计规范\n\n"
         "## 1. GUI 库\n选定库：`ttkbootstrap`\n理由：现代外观。\n\n"
-        "## 2. 色彩系统\n主色 #1f6aa5。\n\n"
-        "## 3. 字体与排版\n标题 24pt。\n"
+        "## 2. 窗口\n标题：批量重命名工具\n初始尺寸：900x650\n大小可变：是\n\n"
+        "## 3. 色彩系统\n主色 #1f6aa5。\n\n"
+        "## 4. 字体与排版\n标题 24pt。\n"
     )
     calls = {"n": 0}
 
@@ -63,8 +64,9 @@ def test_gui_node_propagates_chosen_framework_to_state(monkeypatch):
     spec = (
         "# Python UI 设计规范\n\n"
         "## 1. GUI 库\n选定库：`customtkinter`\n理由：现代外观。\n\n"
-        "## 2. 色彩系统\n主色 #1f6aa5。\n\n"
-        "## 3. 字体与排版\n标题 24pt。\n"
+        "## 2. 窗口\n标题：番茄钟\n初始尺寸：900x650\n大小可变：是\n\n"
+        "## 3. 色彩系统\n主色 #1f6aa5。\n\n"
+        "## 4. 字体与排版\n标题 24pt。\n"
     )
     monkeypatch.setattr(uid, "call_llm", lambda *a, **k: spec)
     out = uid.python_ui_designer_node({
@@ -172,10 +174,10 @@ def test_ttkbootstrap_rename_idempotent():
 # ───────────── 图接线 ─────────────
 
 def test_python_branch_routes_through_ui_designer():
-    """RA 的 python 分支应先进 python_ui_designer。"""
-    from graph import route_after_ra
-    state = {"architecture_brief": "应用类型：python_gui"}
-    assert route_after_ra(state) == "python_ui_designer"
+    """SA 识别出 python 应用后，web/python 分叉处应先进 python_ui_designer。"""
+    from graph import route_after_sa
+    state = {"blueprint": {"tech_stack": {"app_type": "python_gui", "framework": "tkinter"}}}
+    assert route_after_sa(state) == "python_ui_designer"
 
 
 def test_web_branch_unchanged():
