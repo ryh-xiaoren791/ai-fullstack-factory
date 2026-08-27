@@ -102,6 +102,10 @@ docker compose up --build -d    # 打开 http://localhost:8080
 
 Python 3.12 · LangGraph · FastAPI · SQLAlchemy · React 18 · Vite · TypeScript · Docker Compose
 
+## License
+
+[MIT](LICENSE) © 2026 xiaoren
+
 ## 目录结构
 
 | 路径 | 说明 |
